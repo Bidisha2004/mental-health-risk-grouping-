@@ -1,0 +1,22 @@
+# Local Database
+predictions.db
+
+# Python bytecode & cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual Environments
+venv/
+ENV/
+env/
+
+# Environment Variables / Private Keys
+.env
+.flaskenv
+
+# IDE settings
+.vscode/
+.idea/
